@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 108 108">
+  <title>AccelTest app icon</title>
+  <rect width="108" height="108" fill="#0F172A"/>
+
+  <!-- Stopwatch crown -->
+  <path fill="#fff" d="M65 21h10l1 3H64zM68 24h4v3h-4zM81 29l4 2-2 4-4-2z"/>
+
+  <!-- Stopwatch case -->
+  <path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+        d="M70 25c-7.7 0-14 6.3-14 14s6.3 14 14 14 14-6.3 14-14-6.3-14-14-14z"/>
+
+  <!-- Stopwatch graduations and hand -->
+  <path fill="none" stroke="#00E676" stroke-width="2.5" stroke-linecap="round"
+        d="M70 29v4M80 39h-4M64.5 31.5l-2.1 2.1"/>
+  <path fill="none" stroke="#00E676" stroke-width="3.5" stroke-linecap="round" d="M70 39l7-6"/>
+  <circle cx="70" cy="39" r="3" fill="#00E676"/>
+
+  <!-- Car body -->
+  <path fill="#fff" d="M23 61c2-4 6-6 13-7l7-10c2-3 5-5 10-5l11 1c4 1 8 5 12 10l6 3c3 2 5 5 5 9v6c0 2-1 3-3 3h-2c-1-6-5-10-10-10s-10 4-11 10H47c-1-6-5-10-11-10s-10 4-11 10h-2c-1 0-2-1-2-2v-4c0-2 0-3 2-4z"/>
+
+  <!-- Windows -->
+  <path fill="#0F172A" d="M44 50l5-6c1.5-1.2 3.8-2 6.5-2H58v8zM61 42l3 .8c3.5.9 6.3 3.6 9 7.2H61z"/>
+
+  <!-- Speed accent -->
+  <path fill="none" stroke="#00E676" stroke-width="3.5" stroke-linecap="round" d="M29 59c14-2 35-2 53 0"/>
+
+  <!-- Wheels -->
+  <circle cx="36" cy="69.5" r="8.5" fill="#0F172A" stroke="#fff" stroke-width="2.5"/>
+  <circle cx="72" cy="69.5" r="8.5" fill="#0F172A" stroke="#fff" stroke-width="2.5"/>
+  <circle cx="36" cy="69" r="2.5" fill="#00E676"/>
+  <circle cx="72" cy="69" r="2.5" fill="#00E676"/>
+
+  <!-- Headlight -->
+  <circle cx="82" cy="57.5" r="3" fill="#FFB300"/>
+</svg>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stopwatch crown -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M65,21 L75,21 L76,24 L64,24 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M68,24 L72,24 L72,27 L68,27 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M81,29 L85,31 L83,35 L79,33 Z" />
+
+    <!-- Stopwatch case -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,25 C62.3,25 56,31.3 56,39 C56,46.7 62.3,53 70,53 C77.7,53 84,46.7 84,39 C84,31.3 77.7,25 70,25 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4" />
+
+    <!-- Stopwatch graduations and hand -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,29 L70,33 M80,39 L76,39 M64.5,31.5 L62.4,33.6"
+        android:strokeColor="#FF00E676"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M70,39 L77,33"
+        android:strokeColor="#FF00E676"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M70,36 C71.7,36 73,37.3 73,39 C73,40.7 71.7,42 70,42 C68.3,42 67,40.7 67,39 C67,37.3 68.3,36 70,36 Z" />
+
+    <!-- Car body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M23,61 C25,57 29,55 36,54 L43,44 C45,41 48,39 53,39 L64,40 C68,41 72,45 76,50 L82,53 C85,55 87,58 87,62 L87,68 C87,70 86,71 84,71 L82,71 C81,65 77,61 72,61 C66,61 62,65 61,71 L47,71 C46,65 42,61 36,61 C30,61 26,65 25,71 L23,71 C22,71 21,70 21,69 L21,65 C21,63 21,62 23,61 Z" />
+
+    <!-- Windows -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M44,50 L49,44 C50.5,42.8 52.8,42 55.5,42 L58,42 L58,50 Z" />
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M61,42 L64,42.8 C67.5,43.7 70.3,46.4 73,50 L61,50 Z" />
+
+    <!-- Speed accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,59 C43,57 64,57 82,59"
+        android:strokeColor="#FF00E676"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Wheels -->
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M36,61 C31.3,61 27.5,64.8 27.5,69.5 C27.5,74.2 31.3,78 36,78 C40.7,78 44.5,74.2 44.5,69.5 C44.5,64.8 40.7,61 36,61 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#FF0F172A"
+        android:pathData="M72,61 C67.3,61 63.5,64.8 63.5,69.5 C63.5,74.2 67.3,78 72,78 C76.7,78 80.5,74.2 80.5,69.5 C80.5,64.8 76.7,61 72,61 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5" />
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M36,66.5 C37.4,66.5 38.5,67.6 38.5,69 C38.5,70.4 37.4,71.5 36,71.5 C34.6,71.5 33.5,70.4 33.5,69 C33.5,67.6 34.6,66.5 36,66.5 Z" />
+    <path
+        android:fillColor="#FF00E676"
+        android:pathData="M72,66.5 C73.4,66.5 74.5,67.6 74.5,69 C74.5,70.4 73.4,71.5 72,71.5 C70.6,71.5 69.5,70.4 69.5,69 C69.5,67.6 70.6,66.5 72,66.5 Z" />
+
+    <!-- Headlight -->
+    <path
+        android:fillColor="#FFFFB300"
+        android:pathData="M82,54.5 C83.7,54.5 85,55.8 85,57.5 C85,59.2 83.7,60.5 82,60.5 C80.3,60.5 79,59.2 79,57.5 C79,55.8 80.3,54.5 82,54.5 Z" />
+</vector>
