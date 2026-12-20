@@ -15,7 +15,9 @@ gen/
 out/
 .gradle/
 build/
-gradle-8.5/
+gradle-*
+!gradle/wrapper/gradle-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
 
 # Local configuration file (sdk path, etc.)
 local.properties
